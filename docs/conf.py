@@ -111,6 +111,7 @@ linkcheck_ignore = [
     "https://github.com/maykinmedia/django-setup-configuration/blob/main/README.rst#environment-variable-substitution",
     r"https://opentelemetry\.io/docs/.*",  # times out frequently, even with 30s timeouts
     r"https://referentielijsten.gemeente.nl",
+    r"https://petstore\.swagger\.io/",  # 403 for GitHub Actions runners
 ]
 
 extlinks = {
